@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+:root {
+  --table-border: rgb(214 211 209);
+  --table-head-bg: rgb(245 245 244);
+  --verse-num: rgb(120 113 108);
+}
+
+body {
+  font-family: ui-sans-serif, system-ui, sans-serif;
+}
+
+.verse-ref {
+  color: var(--verse-num);
+  font-variant-numeric: tabular-nums;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th, td {
+  border: 1px solid var(--table-border);
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background: var(--table-head-bg);
+  font-weight: 600;
+}
